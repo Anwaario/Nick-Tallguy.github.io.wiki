@@ -29,4 +29,4 @@ _For Example_
 
 IMAGES/BEG/TREE.DE.PNG
 
-In this example the Images Folder contains a Beginner folder and inside this folder is where the image of the TREE with a German street sign will be located.)
+(In this example the Images Folder contains a Beginner folder and inside this folder is where the image of the TREE with a German street sign will be located.)
