@@ -7,4 +7,4 @@
 2. _Where possible_ the should image should be saved in PNG. format.
 
 
-### **Naming Rules** 
+# **Naming Rules** 
