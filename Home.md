@@ -47,4 +47,4 @@ If the image contains important text or cultural meaning . Please use the the lo
 Otherwise use:
 
 
-    /images/remote/example-fieldpapers.png for the english version
+    /images/remote/example-fieldpapers.png  
