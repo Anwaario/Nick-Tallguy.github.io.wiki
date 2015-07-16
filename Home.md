@@ -1,32 +1,50 @@
 # Images in LearnOsm
-_Please use the following technical specifications when uploading or making edits to images._
+
+Thank you for helping to grow this resource.  
+The following best practices are recommended for image size and naming standards.
+
 
 ## Image Uploads
 
-1. The longest side of any image should not be over 520px.  
-2. _Where possible_ the image should be saved in PNG. format.
+1. The longest side of any image should not be over 520 px.  
+2. Where possible the image should be saved in .PNG format.
+3. OSM tags are always in English.
 
 
-## Naming Rules and Localization
+##Folder Identification
 
 In an organization wide effort to prevent duplicates please assign your images accordingly.
 
-**Folder Identification**
+1. All images are stored in the folder:   **/images**
 
-All images should be in the folder titled **IMAGES** in the specific **SECTION**.
+2. And then in a subfolder with the same name as the chapter document referring to it:
 
-_For Example_
+    * _/images/gps/_
+    * _/images/remote/_
+    * _/images/gps/mapper-holding-a-gps-receiver.png_
+    * _/images/remote/example-fieldpapers.png_
+    * _/images/remote/example-fieldpapers.fr.png_
 
-IMAGES/BEG/TREE.PNG  
+###Using Neutral Language
+All "translations" use the "english" image.
 
-(In this example the Images Folder contains a Beginner Folder inside this folder is where the image of the TREE will be located.)
+**Image:** a picture of a mapper using a gps receiver
 
-**Localization Identifiers**
 
-If the images contains any signs in a language other than english please use the country's two letter identifier when saving the file.
+    * _/images/gps/mapper-holding-a-gps-receiver.png_
 
-_For Example_
 
-IMAGES/BEG/TREE.DE.PNG
+###Using Language Extensions
 
-(In this example the Images Folder contains a Beginner folder and inside this folder is where the image of the TREE with a German street sign will be located.)
+
+If the image contains important text or cultural meaning . Please use the the locale language code i.e. _es - Spanish, en - English, de - German_, etc.
+
+**Image:** a picture of field papers from France
+
+
+    * /images/remote/example-fieldpapers.fr.png
+
+Otherwise use:
+
+
+    /images/remote/example-fieldpapers.png for the english version
